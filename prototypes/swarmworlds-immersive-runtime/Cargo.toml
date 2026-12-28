@@ -1,0 +1,9 @@
+[package]
+name = "swarmworlds-immersive-runtime"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Deterministic, permission-aware scene and expression state for Atlas SwarmWorlds prototypes"
+
+[lib]
+path = "src/lib.rs"
