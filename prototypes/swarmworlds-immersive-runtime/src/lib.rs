@@ -10,7 +10,7 @@ pub struct Hsn { pub house: u8, pub sphere: u8, pub node: u8 }
 impl Hsn {
     pub const fn new(house:u8,sphere:u8,node:u8)->Option<Self>{
         let nexus=house==0&&sphere==0&&node==0;
-        let valid=(1..=12).contains(&house)&&(1..=12).contains(&sphere)&&(1..=12).contains(&node);
+        let valid=house>=1&&house<=12&&sphere>=1&&sphere<=12&&node>=1&&node<=12;
         if nexus||valid {Some(Self{house,sphere,node})} else {None}
     }
     pub const fn ordinal(self)->Option<usize>{
